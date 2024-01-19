@@ -1,5 +1,5 @@
-- Line :
-- Line :
+- Line 1: Imports the Express framework, which is a popular web application framework for Node.js.
+- Line 2: Imports the "Book" model from the specified file path.
 - Line :
 - Line :
 - Line :
