@@ -1,12 +1,9 @@
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 1: Imports useEffect and useState from "react" for managing side effects and state in functional components.
+- Line 2: Imports the "axios" library for making HTTP requests.
+- Line 3: Import `Spinner` for displaying a loading indicator.
+- Line 4: Imports `Link` from "react-router-dom" for creating navigation links.
+- Line 5 - 7: Imports icons (AiOutlineEdit, BsInfoCircle, MdOutlineAddBox, MdOutlineDelete) from popular icon libraries (React Icons) for visual elements.
+- Line 8 - 9: Imports `BooksTable` and `BooksCard` components for displaying books in different layouts.
 - Line :
 - Line :
 - Line :
