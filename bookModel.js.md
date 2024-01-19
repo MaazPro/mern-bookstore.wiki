@@ -1,25 +1,13 @@
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 1: Imports the mongoose library for MongoDB interaction in a Node.js application.
+- Line 3: Defines a Mongoose schema for a book entity with specific properties.
+- Line 4 - 17: Schema Properties:
+   - `title`: String type, required field.
+   - `author`: String type, required field.
+   - `publishYear`: Number type, required field.
+- Line 18 - 20: Specifies additional options for the schema:
+    - `timestamp`s: Automatically adds `createdAt` and `updatedAt` fields to documents for tracking creation and modification times.
+- Line 23: Exports the created Mongoose model (Book) for use in other parts of the applicatio
+
 ```javascript
 1 import mongoose from "mongoose";
 2
