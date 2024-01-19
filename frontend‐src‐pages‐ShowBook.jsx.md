@@ -1,53 +1,24 @@
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 1: Imports `useEffect` and `useState` from "react" for managing side effects and state in functional components.
+- Line 2: Imports the "axios" library for making HTTP requests.
+- Line 3: Imports `useParams` from "react-router-dom" to access parameters from the URL.
+- Line 4 - 5: Imports `BackButton` and `Spinner` components from their respective files.
+- Line 7: Defines a functional component named `ShowBook`.
+- Line 8:`book` Uses `useState` to initialize a state variable for storing book data.
+- Line 9: `loading` Uses `useState` to manage the loading state, indicating whether data is being fetched.
+- Line 10: Utilizes `useParams` from "react-router-dom" to extract the `id` parameter from the URL.
+- Line 12: Uses useEffect to perform side effects, specifically data fetching.
+- Line 13:Sets the loading state to true before making the HTTP request.
+- Line 14:Uses the "axios" library to make a GET request to the specified endpoint (`https://mern-bookstore-ten.vercel.app/books/${id}`).
+- Line 15 - 18: On a successful response, updates the `book` state with the received data. Updates the loading state to `false` after data retrieval.
+- Line 20 - 22: Logs errors to the console if there's an issue with the request. Updates the loading state to false in case of an error.
+- Line 24:An empty dependency array (`[]`) in the `useEffect` ensures that the effect runs only once when the component mounts.
+- Line 26: Renders a div element with the class name 'p-4', serving as a container for the component's content.
+- Line 27: Includes a `BackButton` component for navigation.
+- Line 28: Displays an `<h1>` element with the text 'Show Book' and a text size of 3xl.
+- Line 29 - 30: Uses a ternary operator to conditionally render a `Spinner` component when the `loading` state is `true`.
+- Line 30: If not in a loading state, displays a detailed book information section using Tailwind CSS classes.
+- Line 39 - 55:Displays book information dynamically by accessing properties of the book object. Includes sections for book ID, title, author, publish year, creation time, and last update time.
+- Line 51: Formats creation and last update times using new Date() to convert timestamp strings into readable date formats.
 
 ```javascript
 1 import { useEffect, useState } from "react"
