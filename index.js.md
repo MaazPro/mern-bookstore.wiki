@@ -18,7 +18,19 @@
      - `console.log(request):` Logs the entire request object to the console.
    -  Sending Response:
       - `return response.status(234).send('MERN Stack');`: Sends a response back to the client with a status code of 234 and the body content 'MERN Stack'. The send method is used to `send` a plain text response.
-   
+- Line 30: This code sets up a route in the Express application that delegates handling of paths starting with '/books' to another router or middleware named `booksRoute`.
+- Line 32 - 42:
+  - Database Connection:
+    -  `mongoose.connect(mongoDBURL):` Initiates a connection to the MongoDB database using the URL specified in `mongoDBURL`.
+  - Connection Success Handling:
+    - `.then(() => { ... })`: Executes the following block if the database connection is successful.
+    - `console.log('App connected to database');` : Logs a message indicating a successful connection to the database.
+    - `app.listen(PORT, () => { ... });`: Starts the Express server on the specified port (`PORT`) once the database connection is established.
+  - Server Start:
+    - `console.log(App is listening to port: ${PORT});`: Logs a message indicating that the Express server is listening on the specified port.
+  - Connection Error Handling:
+    - `.catch((error) => { console.log(error); });`: Executes the following block if there is an error in establishing the database connection.
+    - `console.log(error);` : Logs the error to the console.
 ```javascript
 1 import express from 'express';
 2 import { PORT, mongoDBURL } from './config.js';
