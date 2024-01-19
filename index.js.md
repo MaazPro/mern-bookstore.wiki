@@ -6,7 +6,11 @@
 - Line 7: Creates an instance of the Express application.
 - Line 14: Uses the CORS middleware to enable cross-origin resource sharing.
 - Line 16 -24: 
-  -  Mounts middleware to the Express application.
+  - Mounts middleware to the Express application.
+  - Configures the CORS middleware with the following options:
+    - Specifies the allowed origins for cross-origin requests. In this case, it allows requests from 'https://mern-bookstore-ten.vercel.app/' and any origin ('*').
+    - `methods:` Specifies the allowed HTTP methods for cross-origin requests. Here, it allows 'GET', 'POST', 'PUT', and 'DELETE'.
+    - `allowedHeaders:` Specifies the allowed headers for cross-origin requests. In this case, only 'Content-Type' is allowed.
 ```javascript
 1 import express from 'express';
 2 import { PORT, mongoDBURL } from './config.js';
