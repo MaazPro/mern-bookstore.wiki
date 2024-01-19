@@ -4,42 +4,24 @@
 - Line 4: Imports `Link` from "react-router-dom" for creating navigation links.
 - Line 5 - 7: Imports icons (AiOutlineEdit, BsInfoCircle, MdOutlineAddBox, MdOutlineDelete) from popular icon libraries (React Icons) for visual elements.
 - Line 8 - 9: Imports `BooksTable` and `BooksCard` components for displaying books in different layouts.
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 11: Defines a functional component named Home.
+- Line 12: `books`: Uses `useState` to initialize a state variable for storing an array of books.
+- Line 13: `loading`: Uses `useState` to manage the loading state, indicating whether data is being fetched.
+- Line 14:`showType`: Uses `useState` to manage the type of view to display (initially set to 'table').
+- Line 16: Uses `useEffect` to perform side effects, specifically data fetching.
+- Line 17: Sets the loading state to `true` before making the HTTP request.
+- Line 18 - 19: Uses the "axios" library to make a GET request to the specified endpoint (`https://mern-bookstore-ten.vercel.app/books/`).
+- Line 21: On a successful response, updates the books state with the received data.
+- Line 22: Updates the loading state to false after data retrieval.
+- Line 24 - 25: Logs errors to the console if there's an issue with the request.
+- Line 26: Updates the loading state to false in case of an error.
+- Line 28: An empty dependency array (`[]`) in the `useEffect` ensures that the effect runs only once when the component mounts.
+- Line 31: Renders a `div` element with the class name 'p-4', serving as a container for the component's content.
+- Line 33 - 40: Displays two buttons ('Table' and 'Card') for toggling between different views. Buttons have background colors, hover effects, padding, and rounded corners. Uses `onClick` handlers to set the `showType` state to 'table' or 'card' when the corresponding button is clicked.
+- Line 43: Includes a heading 'Book List' and a link/button for adding a new book.
+- Line 44: The add button uses a link (<Link>) to navigate to the '/books/create' route
+- Line 45: The button includes an icon (`MdOutlineAddBox`) with specified styling.
+- Line 48 - 54: Uses a ternary operator to conditionally render a `Spinner` component when the `loading` state is `true`. Conditionally renders either a `BooksTable` or a `BooksCard` component based on the `showType` state. The components receive the books array as a prop. Applies Tailwind CSS classes for styling, such as padding, flex alignment, background colors, and text sizes.
 ```javascript
 1 import { useEffect, useState } from 'react';
 2 import axios from 'axios';
