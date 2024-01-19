@@ -1,27 +1,30 @@
 - Line 1: Imports the Express framework, which is a popular web application framework for Node.js.
 - Line 2: Imports the "Book" model from the specified file path.
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 4: Creates an instance of an Express Router.
+- Line 6: Request Handling:
+   - Listens for a POST request at the root endpoint ('/') using the Express router.
+- Line 7:Try catch statement with 2 arguments request and response.
+ - Line 8: If statement
+- Line 9 - 11: Checks if the required fields (title, author, publishYear) are missing in the request body.
+- Line 13 - 14: If any required field is missing, it responds with a 400 Bad Request status and a corresponding error message.
+- Line 17 - 21: If all required fields are present, creates a new book object (newBook) using the data from the request body.
+- Line 22: Uses the `Book.create()` method to add the new book to the database (assumes a database model named `Book`).
+- Line 23: If the book is successfully created, responds with a 201 Created status and sends the created book as the response.
+- Line 25: If any errors occur during the process, catches the error, logs it to the console.
+- Line 26: Responds with a 500 Internal Server Error status along with an error message to the client.
+- Line 31: Listens for a GET request at the root endpoint ('/') using the Express router
+- Line 33: Retrieves all books from the database using the Book.find({}) method.
+- Line 35: Responds with a 200 OK status.
+- Line 35 - 39: Returns a JSON object containing the count of books and an array of book data.
+- Line 41: If any errors occur during the process, catches the error, logs it to the console.
+- Line 42: Responds with a 500 Internal Server Error status along with an error message to the client.
+- Line 48: Listens for a GET request at the endpoint with a dynamic parameter ':id' using the Express router.
+- Line 50: Extracts the 'id' parameter from the request parameters.
+- Line 51: Retrieves a specific book from the database using the Book.findById(id) method.
+- Line 52 - 54: If the book is not found, responds with a 404 Not Found status and an error message.
+- Line 55: If the book is found, responds with a 200 OK status. Returns a JSON object containing the details of the retrieved book.
+- Line 58: If any errors occur during the process, catches the error, logs it to the console.
+- Line 59: Responds with a 500 Internal Server Error status along with an error message to the client.
 - Line :
 - Line :
 - Line :
