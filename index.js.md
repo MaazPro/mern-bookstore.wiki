@@ -1,3 +1,9 @@
+- Line 1: Imports the Express framework to create a web server.
+- Line 2: Imports the PORT and mongoDBURL constants from a configuration file (config.js).
+- Line 3: Imports the Mongoose library for MongoDB object modeling.
+- Line 4: Imports a module that defines routes related to books.
+- Line 5: Imports the CORS (Cross-Origin Resource Sharing) middleware for handling cross-origin requests.
+
 ```javascript
 1 import express from 'express';
 2 import { PORT, mongoDBURL } from './config.js';
