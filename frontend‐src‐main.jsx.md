@@ -19,17 +19,17 @@
 - Line :
 - Line :
 ```javascript
-import ReactDOM from "react-dom/client";
-import App from "./App.jsx";
-import "./index.css";
-import { BrowserRouter } from "react-router-dom";
-import { SnackbarProvider } from "notistack";
-
-ReactDOM.createRoot(document.getElementById("root")).render(
-  <BrowserRouter>
-    <SnackbarProvider>
-      <App />
-    </SnackbarProvider>
-  </BrowserRouter>
-);
+1 import ReactDOM from "react-dom/client";
+2 import App from "./App.jsx";
+3 import "./index.css";
+4 import { BrowserRouter } from "react-router-dom";
+5 import { SnackbarProvider } from "notistack";
+6
+7 ReactDOM.createRoot(document.getElementById("root")).render(
+8  <BrowserRouter>
+9    <SnackbarProvider>
+10      <App />
+11    </SnackbarProvider>
+12  </BrowserRouter>
+13 );
 ```
