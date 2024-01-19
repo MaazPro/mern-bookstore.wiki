@@ -6,7 +6,7 @@ Line 1 - 13:
  - `Routes:` Describes how incoming requests should be handled. There is one route configuration specified:
     - `src:` Regular expression defining the pattern for incoming requests (any path).
     - `dest:` Specifies the destination for these requests, in this case, it's set to "/".
- - 
+
 ```javascript
 1 {
 2    "version": 2,
