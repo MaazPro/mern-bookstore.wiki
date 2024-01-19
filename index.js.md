@@ -11,6 +11,14 @@
     - Specifies the allowed origins for cross-origin requests. In this case, it allows requests from 'https://mern-bookstore-ten.vercel.app/' and any origin ('*').
     - `methods:` Specifies the allowed HTTP methods for cross-origin requests. Here, it allows 'GET', 'POST', 'PUT', and 'DELETE'.
     - `allowedHeaders:` Specifies the allowed headers for cross-origin requests. In this case, only 'Content-Type' is allowed.
+- Line 25 - 29: Route Definition:
+   - `app.get('/', ...):` Specifies a route for handling HTTP GET requests to the root path ('/').
+   - `(request, response) => { ... }:` Defines a callback function to handle the incoming request and generate a response.
+   - Logging Request Object:
+     - `console.log(request):` Logs the entire request object to the console.
+   -  Sending Response:
+      - `return response.status(234).send('MERN Stack');`: Sends a response back to the client with a status code of 234 and the body content 'MERN Stack'. The send method is used to `send` a plain text response.
+   
 ```javascript
 1 import express from 'express';
 2 import { PORT, mongoDBURL } from './config.js';
