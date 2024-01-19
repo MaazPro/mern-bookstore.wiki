@@ -3,7 +3,10 @@
 - Line 3: Imports the Mongoose library for MongoDB object modeling.
 - Line 4: Imports a module that defines routes related to books.
 - Line 5: Imports the CORS (Cross-Origin Resource Sharing) middleware for handling cross-origin requests.
-
+- Line 7: Creates an instance of the Express application.
+- Line 14: Uses the CORS middleware to enable cross-origin resource sharing.
+- Line 16 -24: 
+  -  Mounts middleware to the Express application.
 ```javascript
 1 import express from 'express';
 2 import { PORT, mongoDBURL } from './config.js';
