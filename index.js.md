@@ -1,44 +1,44 @@
 ```javascript
-import express from 'express';
-import { PORT, mongoDBURL } from './config.js';
-import mongoose from 'mongoose';
-import booksRoute from './routes/booksRoute.js';
-import cors from 'cors';
-
-const app = express();
-
-// Middleware for parsing request body
-app.use(express.json());
-
-// Middleware for handling CORS POLICY
-// Option 1: Allow All Origins with Default of cors(*)
-app.use(cors());
-// Option 2: Allow Custom Origins
-app.use(
-  cors({
-    
-    origin: ['https://mern-bookstore-ten.vercel.app/', "*"],
-    methods: ['GET', 'POST', 'PUT', 'DELETE'],
-    allowedHeaders: ['Content-Type'],
-  })
-);
-
-app.get('/', (request, response) => {
-  console.log(request);
-  return response.status(234).send('MERN Stack');
-});
-
-app.use('/books', booksRoute);
-
-mongoose
-  .connect(mongoDBURL)
-  .then(() => {
-    console.log('App connected to database');
-    app.listen(PORT, () => {
-      console.log(`App is listening to port: ${PORT}`);
-    });
-  })
-  .catch((error) => {
-    console.log(error);
-  });
+1 import express from 'express';
+2 import { PORT, mongoDBURL } from './config.js';
+3 import mongoose from 'mongoose';
+4 import booksRoute from './routes/booksRoute.js';
+5 import cors from 'cors';
+6
+7 const app = express();
+8
+9 // Middleware for parsing request body
+10 app.use(express.json());
+11
+12 // Middleware for handling CORS POLICY
+13 // Option 1: Allow All Origins with Default of cors(*)
+14 app.use(cors());
+15 // Option 2: Allow Custom Origins
+16 app.use(
+17  cors({
+18    
+19    origin: ['https://mern-bookstore-ten.vercel.app/', "*"],
+20    methods: ['GET', 'POST', 'PUT', 'DELETE'],
+21    allowedHeaders: ['Content-Type'],
+22  })
+23 );
+24
+25 app.get('/', (request, response) => {
+26  console.log(request);
+27  return response.status(234).send('MERN Stack');
+28 });
+29
+30 app.use('/books', booksRoute);
+31
+32 mongoose
+33  .connect(mongoDBURL)
+34  .then(() => {
+35    console.log('App connected to database');
+36    app.listen(PORT, () => {
+37      console.log(`App is listening to port: ${PORT}`);
+38    });
+39  })
+40  .catch((error) => {
+41    console.log(error);
+42  });
 ```
