@@ -1,1 +1,15 @@
-Welcome to the mern-bookstore wiki!
+```javascript
+{
+    "version": 2,
+    "builds": [
+        {"src" : "*.js", 
+         "use" : "@vercel/node"}
+    ],
+    "routes" : [
+        {
+            "src" : "/(.*)",
+            "dest": "/"
+        }
+    ]
+}
+```
