@@ -25,42 +25,21 @@
 - Line 55: If the book is found, responds with a 200 OK status. Returns a JSON object containing the details of the retrieved book.
 - Line 58: If any errors occur during the process, catches the error, logs it to the console.
 - Line 59: Responds with a 500 Internal Server Error status along with an error message to the client.
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 64: Listens for a PUT request at the endpoint with a dynamic parameter ':id' using the Express router.
+- Line 66 - 70: Checks if the required fields (title, author, publishYear) are missing in the request body.
+- Line 70 - 74: If any required field is missing, responds with a 400 Bad Request status and a corresponding error message.
+- Line 76: Extracts the 'id' parameter from the request parameters.
+- Line 77: Updates a specific book in the database using the `Book.findByIdAndUpdate(id, request.body)` method.
+- Line 79 - 81: If the book is not found, responds with a 404 Not Found status and an error message.
+- Line 83: If the book is updated successfully, responds with a 200 OK status and a success message.
+- Line 85 - 88: If any errors occur during the process, catches the error, logs it to the console. Responds with a 500 Internal Server Error status along with an error message to the client.
+- Line 92: Listens for a DELETE request at the endpoint with a dynamic parameter ':id' using the Express router.
+- Line 94: Extracts the 'id' parameter from the request parameters.
+- Line 96: Deletes a specific book from the database using the `Book.findByIdAndDelete(id)` method.
+- Line 98 - 100: If the book is not found, responds with a 404 Not Found status and an error message.
+- Line 102: If the book is deleted successfully, responds with a 200 OK status and a success message.
+- Line 104 - 107: If any errors occur during the process, catches the error, logs it to the console. Responds with a 500 Internal Server Error status along with an error message to the client.
+
 ```javascript
 1 import express from 'express';
 2 import { Book } from '../models/bookModel.js';
