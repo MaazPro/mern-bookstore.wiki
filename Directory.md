@@ -1,4 +1,4 @@
-# Content/Directory
+# Directory
 
 ### Files under backendfolder
 - [vercel.json](https://github.com/MaazPro/mern-bookstore/wiki/backend%E2%80%90vercel.json)
