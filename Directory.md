@@ -6,7 +6,7 @@
 - [config.js](https://github.com/MaazPro/mern-bookstore/wiki/backend%E2%80%90config.js)
 
 ### Files under backend/routes
-- 
+- [booksRoute.js](https://github.com/MaazPro/mern-bookstore/wiki/backend%E2%80%90routes%E2%80%90booksRoute.js) 
 
 ### Files under backend/models
 - [bookModel.js](https://github.com/MaazPro/mern-bookstore/wiki/backend%E2%80%90bookModel.js)
