@@ -8,26 +8,12 @@
     - The Link component contains a button-styled element with the following Tailwind CSS classes:- 
     - `bg-sky-800` sets the background color to a darker shade of sky blue.
     - `text-white` sets the text color to white.
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+    - `px-4` and `py-1` provide horizontal and vertical padding.
+    - `rounded-lg` rounds the corners of the button.
+    - `w-fit` sets the width to fit the content.
+    - Inside the `Link`, a `BsArrowLeft` component (an icon representing a left arrow) is rendered with a text size of '2xl'.
+- Line 17: The `BackButton` component is then exported as the default export of the module, making it available for use in other parts of the application.
+
 ```javascript 
 1 import { Link } from 'react-router-dom';
 2 import { BsArrowLeft } from 'react-icons/bs';
