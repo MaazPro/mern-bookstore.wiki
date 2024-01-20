@@ -28,24 +28,7 @@
     - Within this `div`, there's an `h3` element asking the user if they are sure they want to delete a book.
     - A button is provided with a 'Yes, Delete it' label, styled using Tailwind CSS classes, and an `onClick` event handler (`handleDeleteBook` function is called when the button is clicked).
 - Line 50: The entire component is exported as the default export of the module.
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+
 ```javascript
 1 import { useState } from 'react';
 2 import BackButton from '../components/BackButton';
