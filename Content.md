@@ -8,7 +8,7 @@
 ### Files under backend/routes
 - 
 
-### Files under backend backend/models
+### Files under backend/models
 - [bookModel.js](https://github.com/MaazPro/mern-bookstore/wiki/backend%E2%80%90bookModel.js)
 
 ### Files under frontend folder
