@@ -27,9 +27,9 @@
 - Line 43: The main content is wrapped in a div element with specific styling using Tailwind CSS classes.
 - Line 44 - 52: The component includes three input fields for capturing book information (title, author, publish year), each with a corresponding label and state management using the `useState` hook.
       - The `onChange` event handlers are used to update the state variables (`title`, `author`, `publishYear`) as the user inputs information into the corresponding input fields.
-      - A `button` element with the label 'Save' is provided, and it triggers the `handleSaveBook` function when clicked.
-      - The `handleSaveBook` function handles the logic for saving the book, as explained in the previous responses.
-      - In summary, this component represents a form for creating a new book, with input fields for title, author, and publish year, and a button to trigger the saving process. The styling is done using Tailwind CSS classes.
+    - A `button` element with the label 'Save' is provided, and it triggers the `handleSaveBook` function when clicked.
+    - The `handleSaveBook` function handles the logic for saving the book, as explained in the previous responses.
+    - In summary, this component represents a form for creating a new book, with input fields for title, author, and publish year, and a button to trigger the saving process. The styling is done using Tailwind CSS classes.
 
 ```javascript
 1 import { useState } from 'react';
