@@ -19,7 +19,7 @@
     - Set loading state to false.
     - Show an error notification using `enqueueSnackbar`.
     - Log the error to the console for debugging purposes.
-- Line 31 - 49:-
+- Line 32 - 51:-
     - The code defines a React component named `DeleteBook`.
     - The component returns JSX (JavaScript XML) representing the UI structure.
     - The UI structure is enclosed in a `div` element with the class name 'p-4'.
@@ -27,7 +27,7 @@
     - Another `div` element with specific styling (using Tailwind CSS classes) contains the main content.
     - Within this `div`, there's an `h3` element asking the user if they are sure they want to delete a book.
     - A button is provided with a 'Yes, Delete it' label, styled using Tailwind CSS classes, and an `onClick` event handler (`handleDeleteBook` function is called when the button is clicked).
-- Line 50: The entire component is exported as the default export of the module.
+- Line 53: The entire component is exported as the default export of the module.
 
 ```javascript
 1 import { useState } from 'react';
