@@ -14,7 +14,7 @@
 - Line 23 - 26:Displays the book's author with an associated icon (`BiUserCircle`) in a flex container.
 - Line 27 - 41: Creates a set of links/icons for different book operations (show details, information, edit, delete). Each link has an associated icon and a hover effect. Clicking the "Show" icon sets `showModal` state to `true`.
 - Line 42 - 44: Conditionally renders the BookModal component when showModal is true. Passes the book information and a function to close the modal.
-
+- Line 49: Exports the `BookSingleCard` component.
 ```javascript
 1 import { Link } from 'react-router-dom';
 2 import { PiBookOpenTextLight } from 'react-icons/pi';
