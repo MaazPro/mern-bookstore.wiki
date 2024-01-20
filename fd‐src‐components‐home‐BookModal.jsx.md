@@ -1,75 +1,14 @@
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 1: Imports the `AiOutlineClose` component from the 'react-icons/ai' library, representing an icon for closing or canceling.
+- Line 2: Imports the `PiBookOpenTextLight` component from the 'react-icons/pi' library, representing an icon related to books.
+- Line 3: Imports the `BiUserCircle` component from the 'react-icons/bi' library, representing an icon related to user circles.
+- Line 5: Defines a functional component named `BookModal` that takes two props: book (representing book details) and `onClose` (a function to close the modal).
+- Line 8-9: Creates a fixed, full-screen modal overlay with a semi-transparent background. Clicking anywhere on the overlay triggers the `onClose` function.
+- Line 11 - 14: Creates the modal content container with specific styling, preventing clicks within the modal from closing it.
+- Line 15 - 18: Adds a close icon (`AiOutlineClose`) in the top-right corner of the modal. Clicking this icon triggers the `onClose` function.
+- Line 19 - 21: Displays the book's publish year in a styled box with a red background.
+- Line 23 - 30:Displays the book's title and author with associated icons in a flex container.
+- Line 31: Displays a paragraph with a top margin, suggesting a placeholder for additional content or information.
+- Line 32 - 34: Displays an empty paragraph, possibly a placeholder for more content.
 ```javascript
 1 import { AiOutlineClose } from 'react-icons/ai';
 2 import { PiBookOpenTextLight } from 'react-icons/pi';
