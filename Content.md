@@ -8,6 +8,10 @@
 ### Files under backend/routes
 - 
 
+### Files under backend backend/models
+- [bookModel.js](https://github.com/MaazPro/mern-bookstore/wiki/backend%E2%80%90bookModel.js)
+- 
+
 ### Files under "frontend folder"
 - [vite.config.js](https://github.com/MaazPro/mern-bookstore/blob/master/frontend/vite.config.js)
 - [postcss.config.js](https://github.com/MaazPro/mern-bookstore/wiki/frontend%E2%80%90postcss.config.js)
