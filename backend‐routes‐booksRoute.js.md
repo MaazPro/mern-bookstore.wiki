@@ -1,5 +1,4 @@
 - Line 1: Imports the Express.js framework into the current file/module.
-- Line 2:
 - Line 2: Destructures the Book object from a module located at 
 - Line 4:  Creates a new router object using the `Router` function provided by the Express.js framework.
 - Line 6: Defines a route for handling HTTP POST requests at the root path ("/"). The route callback is an asynchronous function that takes the request and response objects as parameters.
@@ -14,12 +13,12 @@
      - `count`: The number of books retrieved.
      - `data`: An array of book objects.
 - Line 40 - 43: If there's an error during the process (e.g., database connection issue), it logs the error, sends a 500 Internal Server Error response, and includes an error message in the response.
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 48: Defines a route for handling HTTP GET requests with a dynamic parameter `:id`. The route callback is an asynchronous function that takes the request and response objects as parameters.
+- Line 50: Extracts the `id` parameter from the request's URL using `request.params`.
+- Line 51: Uses the `Book` model's `findById` method to retrieve a specific book from the database based on the extracted `id`.
+- Line 52 - 54: Checks if a book with the specified `id` exists. If not, it sends a 404 Not Found response with a message indicating that the book does not exist.
+- Line 55: If the book exists, it sends a 200 OK response with a JSON object representing the book.
+- Line 57- 60: If there's an error during the process (e.g., database connection issue), it logs the error, sends a 500 Internal Server Error response, and includes an error message in the response.
 - Line :
 - Line :
 - Line :
