@@ -3,6 +3,11 @@
      - `className` includes Tailwind CSS classes for styling.
      - `animate-ping` adds a pulsating animation.
      - `w-16` sets the width to 16 units.
+     - `h-16` sets the height to 16 units.
+     - `m-8` adds margin around the spinner.
+     - `rounded-full` makes the element a rounded circle.
+     - `bg-sky-600` sets the background color to a shade of sky blue.
+     - The purpose of this component is to provide a visual indicator (spinner) typically used to signify loading or processing.
 ```javascript
 1
 2 const Spinner = () => {
