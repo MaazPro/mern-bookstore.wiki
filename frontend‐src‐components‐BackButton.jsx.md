@@ -1,7 +1,13 @@
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 1: `Link` is imported from 'react-router-dom'. This component is used to navigate between different views or pages in a React application.
+- Line 2: `BsArrowLeft` is imported from 'react-icons/bs'. This is an icon component from the Bootstrap Icons library, representing a left arrow.
+- Line 4: It defines a React functional component named `BackButton` that takes a prop `destination` with a default value of `/`.
+- Line 5 - 15: The component returns JSX (JavaScript XML) representing a back button. Inside the JSX:-
+    - A `div` with the class name 'flex' is used for styling purposes.
+    - A `Link` component from 'react-router-dom' is used to create a navigation link. 
+    - The `to` prop is set to the `destination` prop value or the default value `/`.
+    - The Link component contains a button-styled element with the following Tailwind CSS classes:- 
+    - `bg-sky-800` sets the background color to a darker shade of sky blue.
+    - `text-white` sets the text color to white.
 - Line :
 - Line :
 - Line :
