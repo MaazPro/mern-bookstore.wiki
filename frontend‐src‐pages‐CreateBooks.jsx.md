@@ -1,3 +1,30 @@
+- Line 1: `useState` is imported from 'react' to manage state in functional components.
+- Line 2 - 4: `BackButton` and `Spinner` components are imported from '../components/'.axios is imported for making HTTP requests.
+- Line 5: `useNavigate` is imported from 'react-router-dom' for programmatic navigation.
+- Line 6: `enqueueSnackbar` and `useSnackbar` are imported from 'notistack' for managing snackbars in the application.
+- Line 8:`CreateBooks` is a functional React component.
+- Line 9 - 12: State variables are declared and initialized using the useState hook:-
+     - `title` with its setter function `setTitle`, initialized to an empty string.  
+     - `author` with its setter function `setAuthor`, initialized to an empty string.
+     - `publishYear` with its setter function `setPublishYear`, initialized to an empty string.
+     - `loading` with its setter function `setLoading,` initialized to `false`.
+- Line 13: The `useNavigate` hook is used to obtain the `navigate` function, which can be used for programmatic navigation in the application.
+- Line 14: The `useSnackbar` hook is used to destructure the `enqueueSnackbar` function, likely for displaying snackbars (notification messages).
+- Line 16 - 21: `handleSaveBook` is a function that is triggered when saving a book in a form. Inside the function, a `data` object is created, capturing values from the component's state variables (`title`, `author`, `publishYear`).
+- Line 22: Sets the `setLaoding` function to `true`.
+- Line 23 - 24: `axios.post` is used to make an HTTP POST request to the specified URL `https://mern-bookstore-ten.vercel.app/books/`. The data object is sent along with the POST request.
+- Line 25 - 29: A then block is executed if the POST request is successful, indicating that the book creation was successful.
+    - `setLoading(false)` is used to update the loading state to `false`.
+    - `enqueueSnackbar` is used to display a success message using the 'success' variant in a snackbar.
+    - `navigate('/')` is used to navigate to the root URL.
+- Line 30 - 35: A `catch` block is executed if there is an error during the POST request.
+     - `setLoading(false)` is used to update the loading state to `false`. 
+     - An alert is shown to the user with a general error message.
+     - `enqueueSnackbar` is used to display an error message using the 'error' variant in a snackbar. 
+     - The error details are logged to the console for further debugging.
+- Line 38 :The code represents the jsx of React component named CreateBooks.
+- Line 40 - 42: The UI structure includes a `BackButton`, an h1 element with the text 'Create Book', and a conditional rendering of a Spinner component based on the loading state.
+- Line 43: The main content is wrapped in a div element with specific styling using Tailwind CSS classes.
 - Line :
 - Line :
 - Line :
@@ -16,6 +43,37 @@
 - Line :
 - Line :
 - Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+- Line :
+
 ```javascript
 1 import { useState } from 'react';
 2 import BackButton from '../components/BackButton';
