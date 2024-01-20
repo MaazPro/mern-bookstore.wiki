@@ -1,13 +1,13 @@
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 1: Imports the `Link` component from the 'react-router-dom' library, which is used for navigation in React applications.
+- Line 2: Imports the `AiOutlineEdit` component from the 'react-icons/ai' library, which provides an outline icon for editing.
+- Line 3: Imports the `BsInfoCircle` component from the 'react-icons/bs' library, which provides an icon representing information or details.
+- Line 4: Imports the `MdOutlineAddBox` and `MdOutlineDelete` components from the 'react-icons/md' library, which provide outline icons for adding and deleting, respectively.
+- Line 6: Defines a functional component named `BooksTable` that takes a prop books.
+- Line 8: Creates an HTML table with full width and specifies some styling for borders and spacing.
+- Line 9 : <thead> and <tr> tags define the table header.
+- Line 10 - 20: Defines table header cells with borders, rounded corners, and specific styling. Headers include 'No', 'Title', 'Author' (hidden on smaller screens), 'Publish Year' (hidden on smaller screens), and 'Operations'.
+- Line 22: Begins the table body.
+- Line 23: Maps over the array of books to create table rows for each book.
 - Line :
 - Line :
 - Line :
